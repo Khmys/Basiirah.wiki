@@ -237,5 +237,3 @@ Ni kukuwezesha kuitumia Qur'an kama rejea ya kutafuta elimu. Unapotaka kuandaa d
 **113. Al-Falaq**: Kujilinda kwa Allah dhidi ya shari ya viumbe, giza la usiku, wachawi na wenye husuda.
 
 **114. An-Nās**: Kujilinda kwa Allah, Mola wa watu, dhidi ya wasiwasi wa shetani anayewanong'oneza watu wa kijini na wa kibinadamu.
-
-Kumbuka: maelezo haya ni ya muhtasari na yametoka kwenye ufahamu wangu wa jumla, si kwenye PDF. Kwa kutafuta mafundisho maalum, tafsiri kamili ya sura husika ni bora zaidi.
