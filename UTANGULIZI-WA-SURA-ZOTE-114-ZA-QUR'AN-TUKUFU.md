@@ -85,3 +85,133 @@ Ni kukuwezesha kuitumia Qur'an kama rejea ya kutafuta elimu. Unapotaka kuandaa d
 
 **50. Qāf**: Ukweli wa Qur'ani na Kiyama, kuumbwa kwa mtu na malaika wawili wanaorekodi, kifo na kufufuliwa, na kusabihi na kuvumilia.
 
+
+**51. Adh-Dhāriyāt**: Kiapo kwa pepo na mawingu kuthibitisha ahadi ya Kiyama, sifa za wachamungu wanaoamka usiku na kuomba msamaha, riziki ya Allah, wageni wa Ibrahim, na lengo la kuumbwa binadamu ni ibada.
+
+**52. Aṭ-Ṭūr**: Kiapo kwa mlima wa Tur na adhabu isiyozuilika ya makafiri, neema za Peponi kwa wachamungu, kukanusha madai ya washirikina, na kumvumilia Mtume ﷺ na kusabihi.
+
+**53. An-Najm**: Ukweli wa Wahyi na Mtume ﷺ kumwona Jibrili, kukosoa kuabudu masanamu (Al-Lāt, Al-ʿUzzā na Manāt), kila mtu atalipwa kwa juhudi yake, na kuhimiza kusujudu.
+
+**54. Al-Qamar**: Kupasuka kwa mwezi, kuangamizwa kwa Nuh, ʿĀd, Thamūd, Lut na Firauni, na mazingatio. Mstari wa "Tumeifanya Qur'ani nyepesi kukumbukwa" hurudiwa.
+
+**55. Ar-Raḥmān**: Neema nyingi za Allah (Qur'ani, uumbaji, bahari, Pepo), na swali linalorudiwa: "Mtazikanusha neema gani za Mola wenu?" Inatofautisha mwisho wa wema na waovu.
+
+**56. Al-Wāqiʿa**: Matukio ya Kiyama na makundi matatu: wa mbele (as-sābiqūn), watu wa kulia na watu wa kushoto. Pia ina dalili za uumbaji na ukweli wa Qur'ani.
+
+**57. Al-Ḥadīd**: Utukufu na ukuu wa Allah, kuhimiza kutoa mali na kuamini, dunia ni mchezo na pambo, na kuwa Allah ameteremsha chuma chenye nguvu na manufaa.
+
+**58. Al-Mujādila**: Hukumu ya Dhihār, adabu za mikutano na minong'ono, na kuwa Allah hawapendi wanaowafanya urafiki maadui Zake. Ilianza na kisa cha Khawla bint Thaʿlaba.
+
+**59. Al-Ḥashr**: Kufukuzwa kwa Bani Nadhir, mgawanyo wa ngawira, sifa za Muhajirina na Ansari, na majina mazuri ya Allah mwishoni mwa sura.
+
+**60. Al-Mumtaḥana**: Kutowafanya maadui wa Allah kuwa marafiki, mfano wa Ibrahim, hukumu za wanawake wanaohama, na kiapo cha utii cha wanawake kwa Mtume ﷺ.
+
+**61. Aṣ-Ṣaff**: Kutosema yale usiyoyatenda, kupigana kwa safu moja, ujumbe wa ʿĪsā wa kumbashiria Ahmad (Muhammad ﷺ), na biashara bora ya kuamini na kujitoa.
+
+**62. Al-Jumuʿa**: Utume wa Muhammad ﷺ kwa wasiojua kusoma, mfano wa wanaobeba Taurati bila kuitumia, na hukumu ya swala ya Ijumaa na kuacha biashara wakati wa adhana.
+
+**63. Al-Munāfiqūn**: Sifa za wanafiki (urongo, kuapa uongo, kuficha ukafiri), kuonya mali na watoto zisikuzuie kumtaja Allah, na kutoa sadaka kabla kifo hakijafika.
+
+**64. At-Taghābun**: Allah ndiye Muumba na Mjuzi, siku ya kudhihirika hasara na faida, mali na watoto ni mtihani, na kumcha Allah kwa uwezo wako.
+
+**65. Aṭ-Ṭalāq**: Hukumu za talaka na eda, kuwatendea wake vizuri, kunyonyesha na gharama, na ahadi ya njia ya kutoka na riziki kwa mwenye kumcha Allah.
+
+**66. At-Taḥrīm**: Adabu za nyumba ya Mtume ﷺ, kutubu toba ya kweli, na mifano ya wake wawili wa makafiri na wanawake wawili wa kuigwa (Firauni's wife na Maryam).
+
+**67. Al-Mulk**: Ufalme wa Allah, uumbaji wa mauti na uhai ili kujaribu matendo, dalili za mbingu na ndege, na kinga ya kaburini inayosomwa kila usiku.
+
+**68. Al-Qalam**: Maadili ya Mtume ﷺ, kukanusha madai ya wazimu, kisa cha wenye bustani, na subira ya Yunus (Dhun-Nun).
+
+**69. Al-Ḥāqqa**: Uhakika wa Kiyama, mwisho wa Thamūd, ʿĀd na Firauni, kupewa kitabu kuume na kushotoni, na ukweli wa Qur'ani.
+
+**70. Al-Maʿārij**: Adhabu isiyozuilika, sifa za wanaosalia na kutoa, hulka ya binadamu ya papara, na ukumbusho wa Kiyama.
+
+**71. Nūḥ**: Miaka mingi ya Nuh akiwaita watu kwa siri na hadharani, dalili za neema ya Allah, na kuangamizwa kwa waliomkanusha.
+
+**72. Al-Jinn**: Majini waliosikiliza Qur'ani na kuamini, mfumo wa ghaibu unajulikana na Allah pekee, na kwamba Mtume ﷺ hana nguvu ya kudhuru wala kunufaisha.
+
+**73. Al-Muzzammil**: Kuamka kusali usiku, kusoma Qur'ani kwa taratibu, kutegemea Allah, na mwishoni kupunguziwa mzigo wa swala ya usiku.
+
+**74. Al-Muddaththir**: Mwito wa kuonya, kujitakasa na kuvumilia, onyo kwa aliyeikaidi Qur'ani, na kuwa kila mtu atawajibika kwa alichokichuma.
+
+**75. Al-Qiyāma**: Ukweli wa Kiyama, nafsi inayojilaumu, kifo na mwisho wa binadamu, na uwezo wa Allah kumfufua aliyemuumba mara ya kwanza.
+
+**76. Al-Insān**: Kuumbwa kwa binadamu na mtihani, sifa za wema (Al-Abrār) wanaolisha maskini kwa ajili ya Allah, na neema za Peponi.
+
+**77. Al-Mursalāt**: Viapo vya pepo na malaika, hoja za Kiyama, maonyo kwa wakanushaji, na kauli inayorudiwa: "Ole siku hiyo kwa wanaokanusha."
+
+**78. An-Naba'**: Habari kuu ya Kiyama, dalili za uumbaji (ardhi, milima, usingizi, mvua), Siku ya Uamuzi, na malipo ya wachamungu.
+
+**79. An-Nāziʿāt**: Malaika wanaochukua roho, kisa kifupi cha Musa na Firauni, uumbaji wa mbingu na ardhi, na kuzuia nafsi na matamanio.
+
+**80. ʿAbasa**: Mtume ﷺ alipomkunja uso kwa kipofu (Ibn Umm Maktūm), ukumbusho ni wa anayetaka kujifunza, neema za chakula, na hali ya Siku ya Kiyama.
+
+**81. At-Takwīr**: Matukio ya mwisho wa dunia (jua kukunjwa, nyota kuanguka), kuuliza msichana aliyezikwa hai, na ukweli wa Qur'ani.
+
+**82. Al-Infiṭār**: Kupasuka kwa mbingu, malaika wanaorekodi matendo, kuhoji binadamu kuhusu kumkufuru Mola aliyemuumba, na malipo ya wema na waovu.
+
+**83. Al-Muṭaffifīn**: Onyo kwa wanaopunja kwenye kipimo, kitabu cha watu waovu (Sijjīn) na wema (ʿIlliyyūn), na kuwacheka waumini.
+
+**84. Al-Inshiqāq**: Kupasuka kwa mbingu, kupewa kitabu kuume au nyuma ya mgongo, na kuhesabiwa kwa wepesi au kwa shida.
+
+**85. Al-Burūj**: Kisa cha watu wa mahandaki (Aṣḥāb al-Ukhdūd) waliowachoma waumini, ahadi ya Allah kwa waumini wavumilivu, na ukuu wa Qur'ani.
+
+**86. Aṭ-Ṭāriq**: Kiapo kwa nyota ya usiku, binadamu aliumbwa kwa maji yanayotoka kwa nguvu, Allah anaweza kumfufua, na Qur'ani ni neno la kupambanua.
+
+**87. Al-Aʿlā**: Kumsabihi Allah, Muumba na Mpangaji wa vitu, kujitakasa na kuswali, na kuipa Akhera kipaumbele kuliko dunia.
+
+**88. Al-Ghāshiya**: Hali ya watu wa Motoni na Peponi, kutazama dalili za uumbaji (ngamia, mbingu, milima, ardhi), na wajibu wa Mtume ni kukumbusha tu.
+
+**89. Al-Fajr**: Viapo vya alfajiri na usiku, mwisho wa ʿĀd, Thamūd na Firauni, mtihani wa neema na shida, na wito kwa nafsi iliyotulia kurudi kwa Mola.
+
+**90. Al-Balad**: Kiapo kwa mji wa Makka, binadamu aumbwa kwa taabu, na njia ngumu ya wema: kuwakomboa watumwa, kulisha wenye njaa na kuwahurumia mayatima.
+
+**91. Ash-Shams**: Viapo vya jua, mwezi, mchana na usiku, mwenye kuitakasa nafsi yake amefaulu, na kisa kifupi cha Thamūd na ngamia wa Salih.
+
+**92. Al-Layl**: Tofauti ya juhudi za watu, anayetoa na kumcha Allah hurahisishiwa njia ya wema, na bakhili huangamia.
+
+**93. Aḍ-Ḍuḥā**: Faraja kwa Mtume ﷺ kuwa Allah hajamwacha, ahadi ya mwisho bora kuliko mwanzo, na kuwatendea mayatima na maskini wema.
+
+**94. Ash-Sharḥ**: Kufunguliwa kifua cha Mtume ﷺ, kuondolewa mzigo, kutajwa kwake kuinuliwa, na ahadi kuwa baada ya shida kuna wepesi.
+
+**95. At-Tīn**: Binadamu ameumbwa kwa umbo bora, kisha huporomoshwa asipoamini na kutenda mema, na malipo ya wema hayakatiki.
+
+**96. Al-ʿAlaq**: Sura ya kwanza kuteremshwa: "Soma kwa jina la Mola wako", umuhimu wa elimu na kalamu, na onyo kwa anayemzuia mja kuswali.
+
+**97. Al-Qadr**: Qur'ani iliteremshwa Usiku wa Cheo (Laylat al-Qadr), ambao ni bora kuliko miezi elfu.
+
+**98. Al-Bayyina**: Ushahidi wa wazi wa utume wa Muhammad ﷺ, Watu wa Kitabu na washirikina walivyofarakana, na hali ya wema na waovu wa viumbe.
+
+**99. Az-Zalzala**: Tetemeko la ardhi la Kiyama, ardhi itasema habari zake, na kila atakayetenda wema au ubaya hata wa uzito wa chembe ataliona.
+
+**100. Al-ʿĀdiyāt**: Kiapo kwa farasi wanaokimbia vitani, mwanadamu ni mwingi wa kukanusha neema na hupenda mali kupita kiasi, na Allah anajua yaliyo vifuani.
+
+**101. Al-Qāriʿa**: Hali ya Kiyama inayotetemesha, mizani ya matendo, na tofauti ya aliye na mizani nzito na nyepesi.
+
+**102. At-Takāthur**: Kushindana kujilimbikizia mali kunawaghafilisha watu hadi makaburini, na onyo kuwa wataulizwa neema walizonazo.
+
+**103. Al-ʿAṣr**: Kiapo kwa zama, binadamu yuko hasarani isipokuwa wenye imani, wema, kusaidiana kwenye haki na subira.
+
+**104. Al-Humaza**: Onyo kwa mwenye kusengenya na kukashifu watu, na anayekusanya mali akidhani itampa kuishi milele.
+
+**105. Al-Fīl**: Kisa cha Abraha na jeshi lake la tembo waliotaka kuvunja Kaaba, na Allah akawaangamiza kwa ndege wa Ababil.
+
+**106. Quraysh**: Neema ya Allah kwa Maquraysh (safari za biashara za baridi na kiangazi) na wito wa kumuabudu Mola wa Nyumba hii.
+
+**107. Al-Māʿūn**: Onyo kwa anayekanusha Malipo, anayewadharau mayatima na maskini, na wenye kuswali bila kujali swala zao na riya.
+
+**108. Al-Kawthar**: Mtume ﷺ amepewa kheri nyingi (Kawthar), na amri ya kuswali na kuchinja kwa ajili ya Allah.
+
+**109. Al-Kāfirūn**: Kujitenga kikamilifu na ibada za ushirikina: "Ninyi ni dini yenu na mimi ni dini yangu."
+
+**110. An-Naṣr**: Ushindi na kuingia kwa watu katika dini ya Allah kwa makundi, na amri ya kusabihi na kuomba msamaha.
+
+**111. Al-Masad**: Mwisho wa Abu Lahab na mkewe waliomuumiza Mtume ﷺ, na mali yake haikumfaa.
+
+**112. Al-Ikhlāṣ**: Tauhidi safi: Allah ni mmoja, Anayetegemewa, hakuzaa wala hakuzaliwa, na hana anayefanana Naye.
+
+**113. Al-Falaq**: Kujilinda kwa Allah dhidi ya shari ya viumbe, giza la usiku, wachawi na wenye husuda.
+
+**114. An-Nās**: Kujilinda kwa Allah, Mola wa watu, dhidi ya wasiwasi wa shetani anayewanong'oneza watu wa kijini na wa kibinadamu.
+
+Kumbuka: maelezo haya ni ya muhtasari na yametoka kwenye ufahamu wangu wa jumla, si kwenye PDF. Kwa kutafuta mafundisho maalum, tafsiri kamili ya sura husika ni bora zaidi.
