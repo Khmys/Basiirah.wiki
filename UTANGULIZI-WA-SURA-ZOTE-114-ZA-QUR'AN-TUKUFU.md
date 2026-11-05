@@ -24,6 +24,29 @@ Ni kukuwezesha kuitumia Qur'an kama rejea ya kutafuta elimu. Unapotaka kuandaa d
 
 **10. Yūnus**: Ukweli wa Wahyi, dalili za Allah ulimwenguni, kisa cha Yunus, Nuh, Musa na Firauni, na kwamba uongofu unatoka kwa Allah.
 
+**11. Hūd**: Subira juu ya msimamo wa haki. Ina visa vya Nuh, Hud, Salih, Ibrahim, Lut, Shuayb na Musa, vikionyesha mwisho wa wanaokanusha. Pia ina agizo la "simama imara kama ulivyoamrishwa."
+
+**12. Yūsuf**: Kisa kizima cha Nabii Yusuf: wivu wa ndugu, kisima, utumwa, mtihani wa mke wa Aziz, gerezani, kupanda cheo, na kukutana tena na familia. Mafundisho: subira, uaminifu, kujizuia na maovu, na msamaha.
+
+**13. Ar-Raʿd**: Ukweli wa Qur'ani na dalili za uwezo wa Allah (radi, mawingu, mimea), kumtaja Allah kunaleta utulivu wa moyo, na Allah hakibadilishi hali ya watu mpaka wabadilishe wenyewe.
+
+**14. Ibrāhīm**: Shukrani kwa neema, kuondoa watu gizani kuwapeleka kwenye nuru, dua za Ibrahim kwa Makka na kizazi chake, na onyo juu ya ghadhabu ya Siku ya Kiyama.
+
+**15. Al-Ḥijr**: Kuhifadhiwa kwa Qur'ani, uumbaji wa Adam na kiburi cha Iblisi, wageni wa Ibrahim, kuangamizwa kwa watu wa Lut, na kuvumilia maudhi kwa msamaha mzuri.
+
+**16. An-Naḥl**: Kuhesabu neema za Allah (nyuki, wanyama, mvua, bahari) na kuzishukuru. Ina amri za uadilifu, ihsani, kutimiza ahadi na kulingania kwa hekima.
+
+**17. Al-Isrā'**: Safari ya usiku ya Mtume ﷺ, wema kwa wazazi, kuepuka israfu na uzinzi, maadili ya kijamii, na ukuu wa Qur'ani.
+
+**18. Al-Kahf**: Kinga dhidi ya fitina nne: imani (Watu wa Pango), mali (wenye bustani mbili), elimu (Musa na Khidr) na mamlaka (Dhul-Qarnayn). Husomwa siku ya Ijumaa.
+
+**19. Maryam**: Visa vya Zakariya, Yahya, Maryam na ʿĪsā, Ibrahim, Musa, Ismail na Idris. Mafundisho: dua, rehema ya Allah na kuwa Allah hana mtoto.
+
+**20. Ṭā Hā**: Kisa cha Musa tangu kuzaliwa, kupewa utume, kukutana na Firauni na wachawi, tukio la ndama, na kisa cha Adam. Inamliwaza Mtume ﷺ kwamba Qur'ani haikuteremshwa ili apate taabu.
+
+
+**10. Yūnus**: Ukweli wa Wahyi, dalili za Allah ulimwenguni, kisa cha Yunus, Nuh, Musa na Firauni, na kwamba uongofu unatoka kwa Allah.
+
 **21. Al-Anbiyā'**: Manabii wengi wanaotajwa kwa ufupi (Ibrahim, Lut, Nuh, Daudi, Sulaiman, Ayyub, Yunus, Zakariya na wengine). Mafundisho: dini yao ni moja, na ahadi ya Kiyama iko karibu.
 
 **22. Al-Ḥajj**: Tetemeko la Kiyama, dalili za kufufuliwa, mambo ya Hajj na utukufu wa Al-Kaaba, ruhusa ya kujitetea vitani, na kuwa waumini ni umma mmoja.
