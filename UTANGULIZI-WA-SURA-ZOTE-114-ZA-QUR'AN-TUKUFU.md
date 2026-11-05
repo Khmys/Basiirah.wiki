@@ -1,3 +1,9 @@
+Mwongozo wa kujua mafundisho, mafunzo na mada zinazopatikana ndani ya kila sura.
+>Lengo la mwongozo huu
+
+Ni kukuwezesha kuitumia Qur'an kama rejea ya kutafuta elimu. Unapotaka kuandaa darsa, kujifunza jambo fulani au kutafuta mwongozo wa maisha, utaangalia utangulizi wa sura na kujua ni mafundisho gani yanapatikana ndani yake.
+
+
 **1. Al-Fātiḥah**: Sifa kwa Allah, ibada Kwake peke Yake, na dua ya kuomba uongofu wa njia iliyonyoka. Inafaa ukitafuta msingi wa dua na tauhidi.
 
 **2. Al-Baqara**: Sura ndefu kuliko zote. Ina sifa za waumini, wanafiki na makafiri, kisa cha Adam, Bani Israili, Ibrahim na Kaaba, mabadiliko ya Qibla, funga, Hajj, riba, sheria ya madeni, Ayat al-Kursi na dua za mwisho. Ni sura ya sheria za maisha na imani.
