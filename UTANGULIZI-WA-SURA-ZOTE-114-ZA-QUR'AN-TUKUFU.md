@@ -74,7 +74,8 @@ Ni kukuwezesha kuitumia Qur'an kama rejea ya kutafuta elimu. Unapotaka kuandaa d
 
 **33. Al-Aḥzāb**: Vita vya Khandaq (Ahzab), kumuiga Mtume ﷺ kama kigezo bora, hukumu za ndoa na kuasili, hijabu na adabu za nyumba ya Mtume, na uzito wa amana.
 
-**34. Saba'**: Visa vya Daudi na Sulaiman, watu wa Saba waliokanusha neema za Allah, onyo dhidi ya kiburi cha mali na kuwategemea waliokuwa si Allah, na Mtume ﷺ ni mtumwa kwa watu wote.
+
+**34. Saba'**: Visa vya Daudi na Sulaiman, watu wa Saba waliokanusha neema za Allah, onyo dhidi ya kiburi cha mali na kuwategemea wasio Allah, na Mtume ﷺ ametumwa kwa watu wote.
 
 **35. Fāṭir**: Allah ndiye Muumba, Mfungua rehema na Mruzuku. Pia inahusu hatari ya Shetani, tofauti ya wasomi wanaomcha Allah, na wanaosoma Kitabu na kutekeleza.
 
@@ -86,7 +87,7 @@ Ni kukuwezesha kuitumia Qur'an kama rejea ya kutafuta elimu. Unapotaka kuandaa d
 
 **39. Az-Zumar**: Kumuabudu Allah kwa ikhlasi, onyo kwa wanaotegemea waombezi wasio Yeye, kutowakata tamaa watu na rehema ya Allah (aya ya matumaini), na makundi ya Peponi na Motoni.
 
-**40. Ghāfir (Al-Mu'min)**: Allah husamehe dhambi na hukubali toba. Ina kisa cha mwumini wa watu wa Firauni, na dua kuwa ndiyo ibada.
+**40. Ghāfir (Al-Mu'min)**: Allah husamehe dhambi na hukubali toba. Ina kisa cha muumini wa watu wa Firauni, na umuhimu wa dua.
 
 **41. Fuṣṣilat**: Qur'ani ni Kitabu kilichofafanuliwa kwa Kiarabu, mwisho wa ʿĀd na Thamūd waliokanusha, ushahidi wa viungo vya mwili Siku ya Kiyama, na kuamrisha kulipa ubaya kwa wema.
 
@@ -139,7 +140,7 @@ Ni kukuwezesha kuitumia Qur'an kama rejea ya kutafuta elimu. Unapotaka kuandaa d
 
 **65. Aṭ-Ṭalāq**: Hukumu za talaka na eda, kuwatendea wake vizuri, kunyonyesha na gharama, na ahadi ya njia ya kutoka na riziki kwa mwenye kumcha Allah.
 
-**66. At-Taḥrīm**: Adabu za nyumba ya Mtume ﷺ, kutubu toba ya kweli, na mifano ya wake wawili wa makafiri na wanawake wawili wa kuigwa (Firauni's wife na Maryam).
+**66. At-Taḥrīm**: Adabu za nyumba ya Mtume ﷺ, kutubu toba ya kweli, na mifano ya wake wawili wa makafiri (mke wa Nuh na mke wa Lut) na wanawake wawili wa kuigwa (mke wa Firauni na Maryam).
 
 **67. Al-Mulk**: Ufalme wa Allah, uumbaji wa mauti na uhai ili kujaribu matendo, dalili za mbingu na ndege, na kinga ya kaburini inayosomwa kila usiku.
 
@@ -151,7 +152,7 @@ Ni kukuwezesha kuitumia Qur'an kama rejea ya kutafuta elimu. Unapotaka kuandaa d
 
 **71. Nūḥ**: Miaka mingi ya Nuh akiwaita watu kwa siri na hadharani, dalili za neema ya Allah, na kuangamizwa kwa waliomkanusha.
 
-**72. Al-Jinn**: Majini waliosikiliza Qur'ani na kuamini, mfumo wa ghaibu unajulikana na Allah pekee, na kwamba Mtume ﷺ hana nguvu ya kudhuru wala kunufaisha.
+**72. Al-Jinn**: Majini waliosikiliza Qur'ani na kuamini, elimu ya ghaibu iko kwa Allah pekee, na Mtume ﷺ hana uwezo wa kudhuru wala kunufaisha.
 
 **73. Al-Muzzammil**: Kuamka kusali usiku, kusoma Qur'ani kwa taratibu, kutegemea Allah, na mwishoni kupunguziwa mzigo wa swala ya usiku.
 
