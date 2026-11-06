@@ -1,4 +1,5 @@
 ## UNA UWEZO MKUBWA NDANI YAKO WA KUFANYA MAMBO MAKUBWA YATOKEE!
+![JIM ROHN](https://raw.githubusercontent.com/Khmys/Basiirah/refs/heads/main/Khamis/Picha/JIM%20ROHN1.jpeg)
 
 # JIM ROHN – SEMINA YA MAENDELEO BINAFSI
 
