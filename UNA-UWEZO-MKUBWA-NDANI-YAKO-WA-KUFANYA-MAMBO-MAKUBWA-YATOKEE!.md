@@ -1,10 +1,10 @@
 
-#JIM ROHN – SEMINA YA MAENDELEO BINAFSI
+# JIM ROHN – SEMINA YA MAENDELEO BINAFSI
 
 
 ---
 
-UTANGULIZI: UNA UWEZO MKUBWA NDANI YAKO
+# UTANGULIZI: UNA UWEZO MKUBWA NDANI YAKO
 
 “Tomorrow you can do the most remarkable things.”
 
@@ -53,9 +53,9 @@ Hebu tuangalie mambo manne muhimu yanayohitajika katika safari ya maendeleo bina
 
 ---
 
-SEHEMU YA KWANZA: MAMBO MANNE MUHIMU YA KUBADILISHA MAISHA YAKO
+# SEHEMU YA KWANZA: MAMBO MANNE MUHIMU YA KUBADILISHA MAISHA YAKO
 
-1. JENGA NIDHAMU BINAFSI (SELF-DISCIPLINE)
+>1. JENGA NIDHAMU BINAFSI (SELF-DISCIPLINE)
 
 Kubadilisha maisha kunahitaji zaidi ya kutoa matamko makubwa au kuwa na shauku tu ya kufanya mambo.
 
@@ -110,11 +110,11 @@ Kwa mfano:
 
 
 
-Yafanye mambo haya madogo madogo kwa uthabiti.
+**Yafanye mambo haya madogo madogo kwa uthabiti.**
 
 Kadiri unavyoendelea kuyatekeleza, ndivyo unavyojenga uwezo wa kujiongoza na kushinda changamoto kubwa zaidi.
 
-Fikiria mtu ambaye ameshindwa hata kuamka wakati ambao ameupanga.
+>Fikiria mtu ambaye ameshindwa hata kuamka wakati ambao ameupanga.
 
 Unadhani atakuwa na uwezo gani wa kusimamia mradi mkubwa unaohitaji kujitoa au kukamilishwa kwa miezi kadhaa?
 
@@ -122,12 +122,12 @@ Kama hauwezi kusimamia mambo madogo madogo, itakuwa vigumu zaidi kusimamia mambo
 
 Kwa hiyo, jenga nidhamu katika mambo madogo kuanzia leo hii ili uwe tayari kukabiliana na majukumu makubwa ya kesho.
 
-Hilo ni jambo la kwanza: Nidhamu binafsi (Self-Discipline).
+**Hilo ni jambo la kwanza: Nidhamu binafsi (Self-Discipline).**
 
 
 ---
 
-2. JIFUNZE KUJIHAMASISHA WEWE MWENYEWE (SELF-MOTIVATION)
+# 2. JIFUNZE KUJIHAMASISHA WEWE MWENYEWE (SELF-MOTIVATION)
 
 Jambo la pili unalolihitaji ili kubadilisha maisha yako ni uwezo wako wa kujihamasisha wewe mwenyewe.
 
@@ -194,7 +194,7 @@ Hilo ni jambo la pili: Kujihamasisha mwenyewe (Self-Motivation).
 
 ---
 
-3. ENDELEA KUJIFUNZA NA KUTAFUTA MAARIFA (START AND KEEP LEARNING)
+# 3. ENDELEA KUJIFUNZA NA KUTAFUTA MAARIFA (START AND KEEP LEARNING)
 
 Jambo la tatu muhimu katika kubadilisha maisha yako ni kujifunza.
 
@@ -230,15 +230,15 @@ Na ndiyo maana unahitaji kuwa mtu wa kujifunza kila siku.
 
 Jifunze kuandika na kuhifadhi maarifa
 
-Mwalimu wangu pia alinifundisha jambo jingine muhimu.
+**Mwalimu wangu pia alinifundisha jambo jingine muhimu.**
 
 Aliniambia:
 
-"Unapojifunza jambo ambalo linaweza kukusaidia, usiitumie akili yako kama kabati la kuhifadhia kila kitu unachojifunza."
+>"Unapojifunza jambo ambalo linaweza kukusaidia, usiitumie akili yako kama kabati la kuhifadhia kila kitu unachojifunza."
 
 Jizoeshe kuandika mawazo na taarifa muhimu kwenye daftari ili uweze kuyasoma tena, kuyakumbuka na kuyafanyia kazi pale unapoyahitaji.
 
-Rudia kuyasoma tena na tena.
+**Rudia kuyasoma tena na tena.**
 
 Kadiri unavyorudia kusoma na kutafakari mawazo hayo, ndivyo yanavyoanza kukaa zaidi ndani yako.
 
@@ -333,11 +333,11 @@ Yesu alisisitiza umuhimu wa kuwa kama watoto wadogo.
 
 Hili linatukumbusha kwamba tunahitaji kuwa na moyo wa unyenyekevu, moyo wa kujifunza na kuwa tayari kupokea mambo mapya.
 
-NJIA TATU ZA KUPATA MAARIFA
+# NJIA TATU ZA KUPATA MAARIFA
 
 Sasa ngoja nikupe njia tatu za kupata maarifa yatakayokusaidia kubadilisha maisha yako.
 
-NJIA YA KWANZA: JIFUNZE KWA KUSOMA (READING)
+# NJIA YA KWANZA: JIFUNZE KWA KUSOMA (READING)
 
 Kama unataka kubadilisha mwelekeo wa maisha yako, moja ya njia muhimu ni kusoma vitabu.
 
@@ -377,11 +377,11 @@ Soma vitabu vinavyokupa changamoto.
 
 Soma vitabu vinavyokufundisha mambo mapya.
 
-Dakika 30 kila siku zinaweza kuwa mwanzo wa mabadiliko makubwa sana katika maisha yako.
+>Dakika 30 kila siku zinaweza kuwa mwanzo wa mabadiliko makubwa sana katika maisha yako.
 
 Hiyo ndiyo njia ya kwanza ya kujifunza: Jifunze kwa kusoma.
 
-NJIA YA PILI: JIFUNZE KWA KUSIKILIZA (LISTENING)
+# NJIA YA PILI: JIFUNZE KWA KUSIKILIZA (LISTENING)
 
 Jizungushie watu wanaojua mambo ambayo wewe unataka kuyajua.
 
@@ -430,7 +430,7 @@ Msikilize kwa umakini na ujifunze kutoka kwake.
 
 Hiyo ndiyo njia ya pili: Jifunze kwa kusikiliza.
 
-NJIA YA TATU: JIFUNZE KWA KUCHUNGUZA (OBSERVATION AND ATTENTION)
+# NJIA YA TATU: JIFUNZE KWA KUCHUNGUZA (OBSERVATION AND ATTENTION)
 
 Ningependa uwe mtu mwenye uwezo mkubwa sana wa kuchunguza mambo yanayotokea katika mazingira yako.
 
@@ -438,7 +438,7 @@ Usiache tu maisha yapite bila kuzingatia kile kinachoendelea katika maisha yako.
 
 Unaweza kujifunza mambo mengi sana kwa kuangalia jinsi watu wanavyofanya kazi, jinsi biashara zinavyoendeshwa na jinsi watu wenye mafanikio wanavyofanya maamuzi.
 
-Kuna namna mbili za kuona mambo.
+**Kuna namna mbili za kuona mambo.**
 
 1. Kuona kwa macho (Sight)
 
@@ -446,7 +446,7 @@ Huu ni uwezo wa kutumia macho yako kutambua vitu vinavyokuzunguka.
 
 2. Kuona kwa ufahamu (Insight)
 
-Huu ni uwezo wa kutumia akili yako kutafsiri kile ulichokiona na kupata majibu au mawazo mapya.
+**Huu ni uwezo wa kutumia akili yako kutafsiri kile ulichokiona na kupata majibu au mawazo mapya.**
 
 Unaweza kuona kila kitu kwa macho yako lakini ukashindwa kuelewa maana yake.
 
@@ -473,7 +473,7 @@ Hiyo ndiyo njia ya tatu: Jifunze kwa kuchunguza na kuzingatia.
 
 ---
 
-4. CHUKUA HATUA NA UWE NA MPANGO WA UTEKELEZAJI (TAKE ACTION AND HAVE A GAME PLAN)
+# 4. CHUKUA HATUA NA UWE NA MPANGO WA UTEKELEZAJI (TAKE ACTION AND HAVE A GAME PLAN)
 
 Baada ya kujifunza, baada ya kusoma, baada ya kusikiliza na kuchunguza mambo yanayokuzunguka, kuna jambo jingine muhimu sana:
 
@@ -557,7 +557,7 @@ Usiishie tu kupanga. Anza kufanya. Hatua ndiyo inayogeuza mpango kuwa matokeo.
 
 ---
 
-HITIMISHO: UNAWEZA KUBADILISHA MAISHA YAKO, LAKINI LAZIMA UCHUKUE HATUA
+# HITIMISHO: UNAWEZA KUBADILISHA MAISHA YAKO, LAKINI LAZIMA UCHUKUE HATUA
 
 Nimalizie kwa kusema kwamba maisha yako yanaweza kubadilika, lakini lazima uchukue hatua.
 
@@ -565,21 +565,21 @@ Kuna mambo mengi ambayo unaweza kufanya kuanzia kesho ili uweze kubadilisha mwel
 
 Kumbuka mambo haya manne muhimu:
 
-JAMBO LA KWANZA: JENGA NIDHAMU BINAFSI
+# JAMBO LA KWANZA: JENGA NIDHAMU BINAFSI
 
 Jifunze kufanya mambo ambayo unapaswa kufanya hata pale ambapo hujiskii kuyafanya.
 
-JAMBO LA PILI: JIFUNZE KUJIHAMASISHA WEWE MWENYEWE
+# JAMBO LA PILI: JIFUNZE KUJIHAMASISHA WEWE MWENYEWE
 
 Usiweke maisha yako mikononi mwa mtu mwingine.
 
-JAMBO LA TATU: ENDELEA KUTAFUTA MAARIFA
+# JAMBO LA TATU: ENDELEA KUTAFUTA MAARIFA
 
 Endelea kusoma, endelea kusikiliza, endelea kuuliza maswali.
 
 Lakini kubwa zaidi, endelea kuchunguza mambo yanayokuzunguka.
 
-JAMBO LA NNE: KUWA NA MPANGO WA UTEKELEZAJI
+# JAMBO LA NNE: KUWA NA MPANGO WA UTEKELEZAJI
 
 Andika kile unachotaka kufanya, kisha chukua hatua.
 
@@ -603,9 +603,9 @@ Na kumbuka:
 
 Maisha yako yanaweza kuwa tofauti kabisa kama tu utaamua kufanya mambo tofauti.
 
-INAWEZEKANA!
+# INAWEZEKANA!
 
 
 ---
 
-Chanzo: Jim Rohn – Semina ya Maendeleo Binafsi (Una Uwezo Mkubwa Ndani Yako wa Kufanya Mambo Makubwa Yatokee).
+**Chanzo: Jim Rohn – Semina ya Maendeleo Binafsi (Una Uwezo Mkubwa Ndani Yako wa Kufanya Mambo Makubwa Yatokee).**
